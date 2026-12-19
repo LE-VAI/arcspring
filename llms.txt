@@ -1,0 +1,10 @@
+# VAI ArcSpring
+> Zero-deformation curved-path helical spring differential-geometry proof, interactive WebGL2 cutaway bench, and four-runtime open-source kit.
+
+## Entrypoints
+- [Interactive Workbench](https://le-vai.github.io/arcspring/): Live WebGL2 clear-type cutaway + 2D wire slice metrology + .OBJ exporter.
+- [JavaScript / Three.js Kit](https://le-vai.github.io/arcspring/kit/vai-arcspring.js): Zero-dependency Two-Pass Double-Reflection RMF geometry builder.
+- [Python / CAD Core](https://le-vai.github.io/arcspring/kit/vai_arcspring_core.py): Reference NumPy engine and .OBJ exporter.
+- [Blender 5.x Geometry Nodes](https://le-vai.github.io/arcspring/kit/vai_arcspring_blender_gn.py): Procedural VAI_ArcSpring_GN node-tree builder.
+- [Unity / VRChat HLSL](https://le-vai.github.io/arcspring/kit/VAIArcSpring_UnityVRC.hlsl): Single-draw-call GPU vertex hook.
+- [Design Tokens](https://le-vai.github.io/arcspring/tokens.json): W3C DTCG OKLCH surface, text, and motion tokens.

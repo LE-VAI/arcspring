@@ -1,0 +1,131 @@
+{
+  "status": "PASS",
+  "theorem": "Two-Pass Double-Reflection Rotation-Minimizing Frame over Arc-Length LUT",
+  "fail_first_baselines": {
+    "naive_curve_deform_compressed_eccentricity": 2.17033,
+    "naive_curve_deform_radial_shear_pct": 117.03,
+    "frenet_inflection_max_flip_deg": 180.0,
+    "bishop_rmf_inflection_max_step_deg": 0.0,
+    "single_pass_spine_plane_eccentricity": 7.724024,
+    "two_pass_helix_tangent_eccentricity": 1.0
+  },
+  "verified_presets": [
+    {
+      "preset_id": "xiphos_curved_mag",
+      "label": "XIPHOS Curved Mag",
+      "wire_profile": "round",
+      "spine_length_mm": 115.0,
+      "active_length_mm": 92.0,
+      "min_solid_curved_mm": 26.366,
+      "min_inner_clearance_mm": 5.725,
+      "frame_orthonormality_max_err": 4.440892098500626e-16,
+      "max_wire_eccentricity": 1.0,
+      "mean_wire_eccentricity": 1.0,
+      "vertices": 19742,
+      "triangles": 39480
+    },
+    {
+      "preset_id": "xiphos_curved_mag",
+      "label": "XIPHOS Curved Mag (Compressed)",
+      "wire_profile": "round",
+      "spine_length_mm": 115.0,
+      "active_length_mm": 41.4,
+      "min_solid_curved_mm": 26.366,
+      "min_inner_clearance_mm": 1.311,
+      "frame_orthonormality_max_err": 4.440892098500626e-16,
+      "max_wire_eccentricity": 1.0,
+      "mean_wire_eccentricity": 1.0,
+      "vertices": 19742,
+      "triangles": 39480
+    },
+    {
+      "preset_id": "xiphos_curved_mag",
+      "label": "XIPHOS Curved Mag (Slid Forward)",
+      "wire_profile": "round",
+      "spine_length_mm": 115.0,
+      "active_length_mm": 64.4,
+      "min_solid_curved_mm": 19.175,
+      "min_inner_clearance_mm": 5.424,
+      "frame_orthonormality_max_err": 4.440892098500626e-16,
+      "max_wire_eccentricity": 1.0,
+      "mean_wire_eccentricity": 1.0,
+      "vertices": 14366,
+      "triangles": 28728
+    },
+    {
+      "preset_id": "super_v_recoil",
+      "label": "Super-V Recoil Track",
+      "wire_profile": "round",
+      "spine_length_mm": 116.944,
+      "active_length_mm": 97.063,
+      "min_solid_curved_mm": 28.811,
+      "min_inner_clearance_mm": 5.449,
+      "frame_orthonormality_max_err": 4.440892098500626e-16,
+      "max_wire_eccentricity": 1.0,
+      "mean_wire_eccentricity": 1.0,
+      "vertices": 21534,
+      "triangles": 43064
+    },
+    {
+      "preset_id": "s_bend_inflection",
+      "label": "S-Bend Inflection Conduit",
+      "wire_profile": "round",
+      "spine_length_mm": 161.609,
+      "active_length_mm": 148.68,
+      "min_solid_curved_mm": 59.866,
+      "min_inner_clearance_mm": 3.412,
+      "frame_orthonormality_max_err": 4.440892098500626e-16,
+      "max_wire_eccentricity": 1.0,
+      "mean_wire_eccentricity": 1.0,
+      "vertices": 25118,
+      "triangles": 50232
+    },
+    {
+      "preset_id": "spatial_torsion_3d",
+      "label": "3D Spatial Torsion Conduit",
+      "wire_profile": "round",
+      "spine_length_mm": 141.195,
+      "active_length_mm": 127.076,
+      "min_solid_curved_mm": 35.661,
+      "min_inner_clearance_mm": 5.896,
+      "frame_orthonormality_max_err": 3.3306690738754696e-16,
+      "max_wire_eccentricity": 1.0,
+      "mean_wire_eccentricity": 1.0,
+      "vertices": 23326,
+      "triangles": 46648
+    },
+    {
+      "preset_id": "progressive_dual_rate",
+      "label": "Progressive Dual-Rate Coil",
+      "wire_profile": "round",
+      "spine_length_mm": 112.352,
+      "active_length_mm": 92.128,
+      "min_solid_curved_mm": 28.846,
+      "min_inner_clearance_mm": 5.046,
+      "frame_orthonormality_max_err": 4.440892098500626e-16,
+      "max_wire_eccentricity": 1.0,
+      "mean_wire_eccentricity": 1.0,
+      "vertices": 21534,
+      "triangles": 43064
+    },
+    {
+      "preset_id": "die_spring_rect",
+      "label": "Heavy Die-Spring Rectangular",
+      "wire_profile": "die_rect",
+      "spine_length_mm": 112.352,
+      "active_length_mm": 92.128,
+      "min_solid_curved_mm": 24.038,
+      "min_inner_clearance_mm": 6.515,
+      "frame_orthonormality_max_err": 4.440892098500626e-16,
+      "max_wire_eccentricity": 1.59636794,
+      "mean_wire_eccentricity": 1.59636794,
+      "vertices": 17950,
+      "triangles": 35896
+    }
+  ],
+  "reference_obj_export": {
+    "file": "exports/vai_arcspring_xiphos_curved_mag.obj",
+    "triangles": 12708,
+    "vrchat_magazine_budget_ok": true
+  }
+}

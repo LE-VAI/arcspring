@@ -1,0 +1,9 @@
+{
+  "name": "VAI ArcSpring",
+  "url": "https://le-vai.github.io/arcspring/",
+  "repository": "https://github.com/LE-VAI/arcspring",
+  "license": "MIT",
+  "llms_txt": "https://le-vai.github.io/arcspring/llms.txt",
+  "design_md": "https://le-vai.github.io/arcspring/DESIGN.md",
+  "tokens": "https://le-vai.github.io/arcspring/tokens.json"
+}
